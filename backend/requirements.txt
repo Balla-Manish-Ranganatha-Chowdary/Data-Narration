@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+pandas
+scikit-learn
+seaborn
+matplotlib
+gTTS
+# google-generativeai
+google-genai
+moviepy
+imageio[ffmpeg]
+google-genai
+python-dotenv
